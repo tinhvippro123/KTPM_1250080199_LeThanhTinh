@@ -1,0 +1,11 @@
+**/target/
+**/*.class
+**/.idea/
+**/*.iml
+**/nb-configuration.xml
+**/nbactions.xml
+**/~$*.docx
+**/*.pdf
+**/*.md
+.DS_Store
+Thumbs.db
